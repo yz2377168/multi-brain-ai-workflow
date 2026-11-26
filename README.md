@@ -53,4 +53,4 @@ For a writing task, send the brief and draft straight to Gemini for review. This
 
 Any referral tokens I receive will go toward running these Muse jobs. Each code can be redeemed up to 30 times in total, for 1B tokens per redemption.
 
-My main code is JMXR5O. Backups are IAEJZ7, XPR6ZB, PYFAZ8, H6R2U6, and NYZU39.
+My main code is JMXR5O. Next: NHFTQM, GCYBUA. Backups: IAEJZ7, XPR6ZB, PYFAZ8, H6R2U6, and NYZU39.
