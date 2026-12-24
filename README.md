@@ -51,6 +51,8 @@ For a writing task, send the brief and draft straight to Gemini for review. This
 
 ## Support / Referral
 
-Any referral tokens I receive will go toward running these Muse jobs. Each code can be redeemed up to 30 times in total, for 1B tokens per redemption.
+Disclosure: if you redeem one of my codes, we both get 1B Muse tokens, which I put toward running these jobs.
 
-My main code is JMXR5O. Next: NHFTQM, GCYBUA. Backups: IAEJZ7, XPR6ZB, PYFAZ8, H6R2U6, and NYZU39.
+Update (Dec 24, 2026): newer Muse referral codes appear to be capped at just 3 redemptions, while older codes like mine were issued with a 30-redemption cap and still have slots left. If you are new to Muse, redeem within 48 hours of signing up (Settings → Redeem referral code); each account can redeem once.
+
+My main code is **JMXR5O**. If it is full, try NHFTQM, then GCYBUA.
